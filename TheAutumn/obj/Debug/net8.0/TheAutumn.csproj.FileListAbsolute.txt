@@ -1,0 +1,12 @@
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\TheAutumn.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\TheAutumn.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\TheAutumn.AssemblyInfoInputs.cache
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\TheAutumn.AssemblyInfo.cs
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\TheAutumn.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\bin\Debug\net8.0\TheAutumn.deps.json
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\bin\Debug\net8.0\TheAutumn.dll
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\bin\Debug\net8.0\TheAutumn.pdb
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\TheAutumn.dll
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\refint\TheAutumn.dll
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\TheAutumn.pdb
+C:\Users\Owner\Documents\My Games\Terraria\tModLoader\ModSources\TheAutumn\obj\Debug\net8.0\ref\TheAutumn.dll

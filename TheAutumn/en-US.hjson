@@ -1,0 +1,62 @@
+Mods: {
+	TheAutumn: {
+		Items: {
+			SapGlob: {
+				DisplayName: Sap Glob
+				Tooltip: ""
+			}
+
+			Mulch: {
+				DisplayName: Mulch
+				Tooltip: ""
+			}
+
+			SyrupGreatsword: {
+				DisplayName: Syrup Greatsword
+				Tooltip: ""
+			}
+
+			M1Garand: {
+				DisplayName: M1 Garand
+				Tooltip: ""
+			}
+
+			AutumnGrassSeeds: {
+				DisplayName: Autumn Grass Seeds
+				Tooltip: ""
+			}
+
+			MulchBlock: {
+				DisplayName: Mulch Block
+				Tooltip: ""
+			}
+
+			ThorniteOreBlock: {
+				DisplayName: Thornite Ore
+				Tooltip: "'Warning: Object is pokey.'"
+			}
+
+			ThorniteBar: {
+				DisplayName: Thornite Bar
+				Tooltip: "'Warning: Object is pokey.'"
+			}
+
+			StickySilkBlock: {
+				DisplayName: Sticky Silk Block
+				Tooltip: ""
+			}
+		}
+
+		Biomes: {
+			SurfaceAutumn: {
+				DisplayName: Autumn
+				TownNPCDialogueName: the Autumn
+			}
+
+			UndergroundAutumn: {
+				DisplayName: Underground Autumn
+				TownNPCDialogueName: the Underground Autumn
+			}
+		}
+	}
+}

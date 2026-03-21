@@ -1,0 +1,23 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	SyrupGreatsword: {
+		Tooltip: Lobs bouncy Syrup orbs that have a chance to stun enemies.
+		DisplayName: Syrup Greatsword
+	}
+
+	SapGlob: {
+		Tooltip: ""
+		DisplayName: Sap Glob
+	}
+
+	M1Garand: {
+		Tooltip: Every 8th shot shoots a Burst of 6 bullets with a powerful *PING!
+		DisplayName: M1 Garand
+	}
+
+	Mulch: {
+		Tooltip: ""
+		DisplayName: Mulch
+	}
+}
